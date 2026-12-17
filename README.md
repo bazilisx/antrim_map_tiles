@@ -4,7 +4,13 @@ Historical map tile sets (XYZ format) hosted on GitHub Pages for display as
 **Tile Overlays in Google Earth Web**. Built from National Library of Scotland
 (NLS) historical maps exported via QGIS.
 
-Live site: https://sidequestgame.github.io/genealogy/
+Live site: https://bazilisx.github.io/antrim_map_tiles/
+
+> **Address change.** This repo used to be `sidequestgame/genealogy`. GitHub Pages does not
+> redirect after a user or repository rename, so every overlay that still uses a
+> `sidequestgame.github.io/genealogy/...` URL now gets nothing. The tiles themselves are
+> unchanged and still served (with `Access-Control-Allow-Origin: *`). Edit each Google
+> Earth tile overlay and replace the URL with the one below.
 
 ---
 
@@ -14,25 +20,33 @@ Each map set lives in its own top-level folder, containing a standard XYZ tile
 pyramid (`{z}/{x}/{y}.jpg`):
 
 ```
-genealogy/
+antrim_map_tiles/
 ├── .nojekyll          # tells GitHub Pages to serve folders raw (do not delete)
 ├── README.md
-└── Belfast/
+├── Belfast/
+│   └── {z}/{x}/{y}.jpg   # zoom levels 12–17
+└── Ballymena/
     └── {z}/{x}/{y}.jpg   # zoom levels 12–17
 ```
 
-To add a new area (e.g. Ballymena), create a sibling folder: `Ballymena/{z}/{x}/{y}.jpg`.
+To add a new area, create a sibling folder: `<Area>/{z}/{x}/{y}.jpg`.
 
 ### Tile URL pattern
 
 ```
-https://sidequestgame.github.io/genealogy/<MapSet>/${z}/${x}/${y}.jpg
+https://bazilisx.github.io/antrim_map_tiles/<MapSet>/${z}/${x}/${y}.jpg
 ```
 
 For Belfast:
 
 ```
-https://sidequestgame.github.io/genealogy/Belfast/${z}/${x}/${y}.jpg
+https://bazilisx.github.io/antrim_map_tiles/Belfast/${z}/${x}/${y}.jpg
+```
+
+For Ballymena:
+
+```
+https://bazilisx.github.io/antrim_map_tiles/Ballymena/${z}/${x}/${y}.jpg
 ```
 
 ---
@@ -47,6 +61,8 @@ https://sidequestgame.github.io/genealogy/Belfast/${z}/${x}/${y}.jpg
    - **Overlay URL pattern:** the URL above for your map set
    - **Tile size:** `256`
    - **Tile coverage** (Belfast): N `54.6188`, S `54.5197`, E `-5.8052`, W `-6.0127`
+   - **Tile coverage** (Ballymena): N `54.9271`, S `54.7753`, E `-6.1523`, W `-6.4160`
+     (the outer edge of the zoom-12 tiles, so slightly loose; see the note below)
 5. Click **Done**. It saves to your Google account.
 
 The project **syncs to your Google account**, so it appears automatically on any
@@ -98,7 +114,7 @@ git config http.postBuffer 524288000
 GitHub Pages redeploys automatically (~1–2 min). Verify a tile in a browser:
 
 ```
-https://sidequestgame.github.io/genealogy/Ballymena/12/<x>/<y>.jpg
+https://bazilisx.github.io/antrim_map_tiles/Ballymena/12/<x>/<y>.jpg
 ```
 
 ---
