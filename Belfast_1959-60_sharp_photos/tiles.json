@@ -1,0 +1,26 @@
+{
+ "set": "Belfast_1959-60_sharp_photos",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 15,
+ "zmax": 20,
+ "tiles": 245,
+ "by_zoom": {
+  "15": 3,
+  "16": 5,
+  "17": 8,
+  "18": 19,
+  "19": 51,
+  "20": 159
+ },
+ "bytes": 4520581,
+ "north": 54.6044,
+ "south": 54.60036,
+ "east": -5.93015,
+ "west": -5.93753,
+ "gray": true,
+ "sheet": "Letitia Street, Peter’s Hill, York Street, 1959–60",
+ "year": 1959,
+ "metres_per_pixel_at_zmax": 0.0865
+}
