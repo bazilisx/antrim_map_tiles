@@ -160,13 +160,26 @@ the four 1930 Millfield sheets, which are small preview pictures that carry
 an `oldstreetmaps.co.uk` watermark. Godfrey sheets are own scans of the Alan
 Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans.
 
-**In the Earth project**, folder "Historic Maps":
+**In the Earth project**, folder "Historic Maps" holds four folders. Earth
+draws a layer lower in the list on top, so the order is coarse to fine:
 
-1. "1 Maps to keep on": `Belfast/` (town base), `Belfast_detail_combined/`,
-   `Ballymena/` (town base), `Godfrey_Ballymena_1903/`. Two layers answer any
-   view of Belfast, two any view of Ballymena.
-2. "2 Single maps, one at a time": the other sets, switched off. Switch one
-   on to see that map alone over the combined layer.
+1. "1 Town base maps, 1888-1915 (keep on)": `Belfast/` and `Ballymena/`.
+2. "2 Small-scale maps, 1830 to 1969 (off)": `Belfast_index_maps/`,
+   `Belfast_extracts_1901-1969/`, `Ballymena_1842/`, `Ballymena_1964-65/`.
+   They cover the town base, so they are switched off. Being above folder 3
+   in the list, they never cover a detailed map.
+3. "3 Detailed maps, combined (keep on)": `Belfast_detail_combined/` and
+   `Godfrey_Ballymena_1903/`. With folder 1, two layers answer any view of
+   Belfast and two any view of Ballymena.
+4. "4 Single map types (off, already in folder 3)": `Godfrey_Belfast/`,
+   `Belfast_1959-60/`, `Goad_plans_Belfast/`, to look at one map type alone.
+
+Fresh loads timed on 25 December 2026, 3D buildings off, camera about 280 m:
+the maps were sharp 14 to 16 seconds after the link was opened, with the
+default layers (Letitia Street, Gordon Street) and with all four folders on
+(Letitia Street, Gordon Street, Ballymena, three loads within three minutes,
+no rate limit). Keep **3D buildings off** (View, Basemap settings): with it
+on, today's buildings stand through the old maps and hide them.
 
 Sets replaced by the merged ones and removed from the site on 25 December
 2026 (they are in the git history, and `kdb_map_tiles.py build` cuts them
