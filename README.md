@@ -217,7 +217,7 @@ Notes on these sets:
 
 ### Redrawn vector map (pilot, 25 December 2026)
 
-`Vector_map_pilot/` (zooms 15–21, 667 tiles, 8 MB) is a redrawing, not a
+`Vector_map_pilot/` (zooms 15–21, 1,178 tiles) is a redrawing, not a
 scan. Building outlines, street edges, street names, house numbers and
 business names are traced from the scans and drawn in one style, so the map
 looks the same everywhere and stays crisp at every zoom. The pilot covers two
@@ -225,6 +225,12 @@ blocks: Gordon Street from Goad sheet 11 of 1887, and Letitia Street from the
 Ordnance Survey plan of 1959 to 1960 (rough, because that photo is soft; its
 house numbers are doubtful readings and are drawn in grey). The data behind
 it and the tool (`kdb_vector_map.py`) are in the Kerr_Genealogy repository.
+
+A third part was added later on 25 December 2026: Peter's Hill, Old Lodge Road,
+California Street, Upton Street, Alton Street, Sidney Street, Kildare Street,
+Park Street, Upper Library Street, Kent Street and North Street, from the
+sharp close photo of the 1959 to 1960 plan. Its 211 house numbers and names
+were read twice, by two readers who did not see each other's reading.
 
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
