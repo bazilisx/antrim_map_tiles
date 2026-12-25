@@ -1,0 +1,35 @@
+{
+ "set": "Goad_1887",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 20,
+ "tiles": 210,
+ "by_zoom": {
+  "12": 1,
+  "13": 1,
+  "14": 1,
+  "15": 1,
+  "16": 4,
+  "17": 6,
+  "18": 14,
+  "19": 42,
+  "20": 140
+ },
+ "bytes": 4003681,
+ "north": 54.60306,
+ "south": 54.59998,
+ "east": -5.92482,
+ "west": -5.92907,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Goad sheet 11, 1887",
+   "year": 1887,
+   "source": "Goad/11.jpg",
+   "px_per_m": 12.7
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.0865
+}
