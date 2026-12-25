@@ -1,0 +1,32 @@
+{
+ "set": "Goad_key_1898",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 17,
+ "tiles": 247,
+ "by_zoom": {
+  "12": 2,
+  "13": 3,
+  "14": 7,
+  "15": 18,
+  "16": 50,
+  "17": 167
+ },
+ "bytes": 4294769,
+ "north": 54.62515,
+ "south": 54.59916,
+ "east": -5.89483,
+ "west": -5.93754,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Goad harbour key, 1898",
+   "year": 1898,
+   "source": "Goad/Key2.jpg",
+   "px_per_m": 1.6
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.6919
+}

@@ -1,0 +1,33 @@
+{
+ "set": "Belfast_1830",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 18,
+ "tiles": 917,
+ "by_zoom": {
+  "12": 1,
+  "13": 4,
+  "14": 9,
+  "15": 20,
+  "16": 56,
+  "17": 181,
+  "18": 646
+ },
+ "bytes": 8521093,
+ "north": 54.61027,
+ "south": 54.5902,
+ "east": -5.91026,
+ "west": -5.94091,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Belfast about 1830 (RIA)",
+   "year": 1830,
+   "source": "Goad/RIA2.jpg",
+   "px_per_m": 2.25
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.3459
+}
