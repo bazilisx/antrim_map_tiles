@@ -1,0 +1,34 @@
+{
+ "set": "Godfrey_Shankill_1901",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 19,
+ "tiles": 2835,
+ "by_zoom": {
+  "12": 2,
+  "13": 2,
+  "14": 6,
+  "15": 12,
+  "16": 40,
+  "17": 150,
+  "18": 551,
+  "19": 2072
+ },
+ "bytes": 34388337,
+ "north": 54.6158,
+ "south": 54.60137,
+ "east": -5.94625,
+ "west": -5.98406,
+ "gray": true,
+ "sheets": [
+  {
+   "name": "Godfrey Shankill, 1901",
+   "year": 1901,
+   "source": "Godfrey/G2new/",
+   "px_per_m": 5.5
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.173
+}

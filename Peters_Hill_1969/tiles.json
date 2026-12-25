@@ -1,0 +1,32 @@
+{
+ "set": "Peters_Hill_1969",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 17,
+ "tiles": 54,
+ "by_zoom": {
+  "12": 1,
+  "13": 2,
+  "14": 2,
+  "15": 4,
+  "16": 12,
+  "17": 33
+ },
+ "bytes": 877811,
+ "north": 54.6046,
+ "south": 54.59894,
+ "east": -5.92656,
+ "west": -5.94169,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Peter’s Hill and Letitia Street, 1969",
+   "year": 1969,
+   "source": "Extracts/Peters Hill 1969.png",
+   "px_per_m": 0.97
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.6919
+}

@@ -4,7 +4,7 @@ Historical map tile sets (XYZ format) hosted on GitHub Pages for display as
 **Tile Overlays in Google Earth Web**. Built from National Library of Scotland
 (NLS) historical maps exported via QGIS.
 
-Live site: https://sidequestgame.github.io/genealogy/
+Live site: https://bazilisx.github.io/antrim_map_tiles/
 
 ---
 
@@ -14,7 +14,7 @@ Each map set lives in its own top-level folder, containing a standard XYZ tile
 pyramid (`{z}/{x}/{y}.jpg`):
 
 ```
-genealogy/
+antrim_map_tiles/
 ├── .nojekyll          # tells GitHub Pages to serve folders raw (do not delete)
 ├── README.md
 └── Belfast/
@@ -26,13 +26,13 @@ To add a new area (e.g. Ballymena), create a sibling folder: `Ballymena/{z}/{x}/
 ### Tile URL pattern
 
 ```
-https://sidequestgame.github.io/genealogy/<MapSet>/${z}/${x}/${y}.jpg
+https://bazilisx.github.io/antrim_map_tiles/<MapSet>/${z}/${x}/${y}.jpg
 ```
 
 For Belfast:
 
 ```
-https://sidequestgame.github.io/genealogy/Belfast/${z}/${x}/${y}.jpg
+https://bazilisx.github.io/antrim_map_tiles/Belfast/${z}/${x}/${y}.jpg
 ```
 
 ---
@@ -46,7 +46,7 @@ https://sidequestgame.github.io/genealogy/Belfast/${z}/${x}/${y}.jpg
 4. Fill in the inspector card:
    - **Overlay URL pattern:** the URL above for your map set
    - **Tile size:** `256`
-   - **Tile coverage** (Belfast): N `54.6188`, S `54.5197`, E `-5.8052`, W `-6.0127`
+   - **Tile coverage:** the North, South, East and West figures for the set, from the tables under "Map sets" below
 5. Click **Done**. It saves to your Google account.
 
 The project **syncs to your Google account**, so it appears automatically on any
@@ -98,7 +98,7 @@ git config http.postBuffer 524288000
 GitHub Pages redeploys automatically (~1–2 min). Verify a tile in a browser:
 
 ```
-https://sidequestgame.github.io/genealogy/Ballymena/12/<x>/<y>.jpg
+https://bazilisx.github.io/antrim_map_tiles/Ballymena/12/<x>/<y>.jpg
 ```
 
 ---
@@ -124,7 +124,74 @@ These were learned the hard way:
 
 ## Map sets
 
-| Area      | Folder       | Zooms | Tiles | Source |
-|-----------|--------------|-------|-------|--------|
-| Belfast   | `Belfast/`   | 12–17 | 5,934 | NLS historical maps |
-| Ballymena | `Ballymena/` | 12–17 | 8,933 | NLS historical maps |
+### Town base maps (QGIS export, `.jpg`)
+
+| Area      | Folder       | Zooms | Tiles | North | South | East | West | Source |
+|-----------|--------------|-------|-------|-------|-------|------|------|--------|
+| Belfast   | `Belfast/`   | 12–17 | 5,934 | 54.6516 | 54.5609 | -5.8035 | -6.0150 | NLS historical maps |
+| Ballymena | `Ballymena/` | 12–17 | 8,933 | 54.9098 | 54.7896 | -6.1633 | -6.4023 | NLS historical maps |
+
+URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y}.jpg`
+
+### House-level maps (cut from the Kerr Historical Atlas, `.png`)
+
+Added 25 December 2026. These are the maps of the Kerr Historical Atlas
+(`3_Places/Maps/Historical_Atlas/` in the Genealogy_Data Dropbox folder), cut
+into the same kind of tile pyramid as the two sets above. Each folder holds a
+`tiles.json` with its bounds, zoom range, tile counts and the sheets it was
+made from.
+
+| Folder | Zooms | Tiles | MB | North | South | East | West | Source |
+|--------|-------|-------|----|-------|-------|------|------|--------|
+| `Goad_1887/` | 12–20 | 2,264 | 45.5 | 54.6053 | 54.5929 | -5.9205 | -5.9348 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
+| `Goad_1898/` | 12–20 | 2,160 | 38.5 | 54.6175 | 54.6020 | -5.9070 | -5.9294 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
+| `Goad_1898_sheets_53-57/` | 12–19 | 976 | 16.6 | 54.6185 | 54.6057 | -5.8974 | -5.9217 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
+| `Goad_1930_Millfield/` | 12–19 | 174 | 4.2 | 54.6055 | 54.5993 | -5.9302 | -5.9369 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
+| `Godfrey_Central_Belfast_1931/` | 12–19 | 2,310 | 46.8 | 54.6014 | 54.5870 | -5.9119 | -5.9465 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
+| `Godfrey_East_Belfast_1902/` | 12–19 | 1,929 | 29.5 | 54.5996 | 54.5853 | -5.8939 | -5.9217 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
+| `Godfrey_Shankill_1901/` | 12–19 | 2,835 | 34.4 | 54.6158 | 54.6014 | -5.9463 | -5.9841 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
+| `Godfrey_Oldpark_1901/` | 12–19 | 5,155 | 28.8 | 54.6302 | 54.6119 | -5.9462 | -6.0067 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
+| `Godfrey_Ballymena_1903/` | 12–19 | 2,864 | 25.1 | 54.8750 | 54.8606 | -6.2482 | -6.2863 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
+| `Belfast_1959-60/` | 12–18 | 389 | 8.1 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies |
+| `Ballymena_1964-65/` | 12–17 | 194 | 3.0 | 54.8715 | 54.8567 | -6.2460 | -6.2802 | Ordnance Survey plan 67-8, own copy |
+| `Belfast_1950s/` | 12–17 | 211 | 4.9 | 54.6249 | 54.5987 | -5.9200 | -5.9541 | Housing Executive plans (Lower Shankill, Lower Oldpark, Tiger's Bay) |
+| `Peters_Hill_1969/` | 12–17 | 54 | 0.9 | 54.6046 | 54.5989 | -5.9266 | -5.9417 | Extracts printed in a Queen's University Belfast paper |
+| `Peters_Hill_1901/` | 12–16 | 21 | 0.5 | 54.6058 | 54.5988 | -5.9262 | -5.9433 | Extracts printed in a Queen's University Belfast paper |
+| `Ballymena_1842/` | 12–16 | 34 | 0.6 | 54.8736 | 54.8601 | -6.2669 | -6.2881 | Ballymena plan of 1842, from an ArcGIS story map |
+
+Total: 21,570 tiles, 287 MB.
+
+URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y}.png`
+
+Notes on these sets:
+
+- **Every tile is named `.png`.** A tile that the map fills completely holds
+  JPEG data under that name, because JPEG is much smaller. A tile on the edge
+  of a sheet is a real PNG with a clear background, so the map underneath shows
+  past the edge. Google Earth Web and browsers read both by content.
+- **Deepest zoom.** Each set goes down to the first zoom that holds the full
+  detail of its scan: zoom 20 for the Goad plans (about 11 pixels per metre),
+  zoom 19 for the Godfrey sheets (about 5.5), zoom 16 to 18 for the rest.
+  A deeper zoom would add tiles and no detail.
+- **One depth per set.** Every sheet in a folder is cut to the same deepest
+  zoom. Goad 1898 sheets 53 to 57 were scanned at half the detail of the other
+  1898 sheets, so they have their own folder.
+- **How they are cut.** `kdb_map_tiles.py` in the private Kerr_Genealogy repo
+  (`7_Automation/repo_tools/kerr_database/`) places each sheet with the atlas's
+  own position numbers, then halves the picture for each shallower zoom.
+  Command: `python3 kdb_map_tiles.py build --atlas <atlas folder> --out <this repo>`.
+
+### What was learned about tile overlays in Google Earth Web (25 December 2026)
+
+- Earth draws every tile overlay **under** every image overlay (a picture added
+  from a KML or KMZ file). A picture layer that covers the same ground hides
+  the tiles. Lines and pins draw above the tiles.
+- Among tile overlays, the one **lower in the list** is drawn on top.
+- New tile overlays go into the folder that is selected when you choose
+  Add, Tile overlay.
+- When you open a project and zoom in past a set's deepest zoom, Earth keeps
+  showing the deepest tiles, enlarged. If you add or edit an overlay while
+  already zoomed in past its deepest zoom, it stays blank until you zoom out
+  once.
+- The first time a project loads tiles from this site, Earth asks to allow
+  content from `bazilisx.github.io`.

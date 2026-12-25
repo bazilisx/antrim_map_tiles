@@ -1,0 +1,44 @@
+{
+ "set": "Belfast_1950s",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 17,
+ "tiles": 211,
+ "by_zoom": {
+  "12": 2,
+  "13": 4,
+  "14": 6,
+  "15": 17,
+  "16": 43,
+  "17": 139
+ },
+ "bytes": 4902124,
+ "north": 54.62485,
+ "south": 54.59872,
+ "east": -5.91996,
+ "west": -5.95412,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Shankill, Peter’s Hill, Old Lodge Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NS.png",
+   "px_per_m": 0.98
+  },
+  {
+   "name": "Lower Oldpark, Crumlin Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NO.png",
+   "px_per_m": 0.71
+  },
+  {
+   "name": "Tiger’s Bay, Duncairn, York Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NT.png",
+   "px_per_m": 0.43
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.6919
+}
