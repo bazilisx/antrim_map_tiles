@@ -229,6 +229,21 @@ it and the tool (`kdb_vector_map.py`) are in the Kerr_Genealogy repository.
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
+### Sharp close photos of the 1959 to 1960 plan (25 December 2026)
+
+`Belfast_1959-60_sharp_photos/` (zooms 15–20, 245 tiles, 4.5 MB) lies over
+`Belfast_1959-60/` where a close photo of the same plan is sharper than the
+whole-sheet photo: Peter's Hill, Carrick Hill and California Street, and
+Smithfield, Winetavern Street and Gresham Street (about 0.06 square km). The
+close photos were taken at an angle, so each was fitted to the whole sheet
+from matching points and straightened onto its grid. Only the parts in focus
+are kept, and the tiles are clear everywhere else. The house numbers printed
+on the plan can be read here. The tool (`kdb_photo_fit.py`) and the fits are
+in the Kerr_Genealogy repository.
+
+URL: `https://bazilisx.github.io/antrim_map_tiles/Belfast_1959-60_sharp_photos/${z}/${x}/${y}.png`,
+box north 54.7, south 54.6, east -5.9, west -6.0.
+
 ### What was learned about tile overlays in Google Earth Web (25 December 2026)
 
 - Earth draws every tile overlay **under** every image overlay (a picture added
