@@ -1,0 +1,56 @@
+{
+ "set": "Belfast_index_maps",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 18,
+ "tiles": 1821,
+ "by_zoom": {
+  "12": 4,
+  "13": 9,
+  "14": 25,
+  "15": 66,
+  "16": 226,
+  "17": 845,
+  "18": 646
+ },
+ "bytes": 23567258,
+ "north": 54.62732,
+ "south": 54.57836,
+ "east": -5.8834,
+ "west": -5.95755,
+ "merged_from": [
+  "Belfast_street_growth_1600-1900",
+  "Goad_key_1898",
+  "Goad_key_1887",
+  "Belfast_1830"
+ ],
+ "order": "the last set in merged_from is on top",
+ "sheets": [
+  {
+   "name": "Street growth 1600 to 1900 (RIA)",
+   "year": 1900,
+   "source": "Goad/RIA5.jpg",
+   "px_per_m": 1.15
+  },
+  {
+   "name": "Goad harbour key, 1898",
+   "year": 1898,
+   "source": "Goad/Key2.jpg",
+   "px_per_m": 1.6
+  },
+  {
+   "name": "Goad city key, 1887",
+   "year": 1887,
+   "source": "Goad/Key1.jpg",
+   "px_per_m": 2.5
+  },
+  {
+   "name": "Belfast about 1830 (RIA)",
+   "year": 1830,
+   "source": "Goad/RIA2.jpg",
+   "px_per_m": 2.25
+  }
+ ]
+}
