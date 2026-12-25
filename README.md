@@ -158,6 +158,10 @@ made from.
 | `Peters_Hill_1969/` | 12–17 | 54 | 0.9 | 54.6046 | 54.5989 | -5.9266 | -5.9417 | Extracts printed in a Queen's University Belfast paper |
 | `Peters_Hill_1901/` | 12–16 | 21 | 0.5 | 54.6058 | 54.5988 | -5.9262 | -5.9433 | Extracts printed in a Queen's University Belfast paper |
 | `Ballymena_1842/` | 12–16 | 34 | 0.6 | 54.8736 | 54.8601 | -6.2669 | -6.2881 | Ballymena plan of 1842, from an ArcGIS story map |
+| `Belfast_street_growth_1600-1900/` | 12–17 | 1,175 | 19.6 | 54.6273 | 54.5784 | -5.8834 | -5.9576 | Street growth map, Royal Irish Academy, Irish Historic Towns Atlas |
+| `Belfast_1830/` | 12–18 | 917 | 8.5 | 54.6103 | 54.5902 | -5.9103 | -5.9409 | Belfast about 1830, Royal Irish Academy, Irish Historic Towns Atlas |
+| `Goad_key_1898/` | 12–17 | 247 | 4.3 | 54.6251 | 54.5992 | -5.8948 | -5.9375 | Goad key plan of the harbour sheets, British Library scan on Wikimedia Commons |
+| `Goad_key_1887/` | 12–18 | 407 | 5.0 | 54.6066 | 54.5907 | -5.9128 | -5.9376 | Goad key plan of the city sheets, British Library scan on Wikimedia Commons |
 
 Total: 21,570 tiles, 287 MB.
 
