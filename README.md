@@ -152,7 +152,7 @@ made from.
 | `Godfrey_Shankill_1901/` | 12–19 | 2,835 | 34.4 | 54.6158 | 54.6014 | -5.9463 | -5.9841 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
 | `Godfrey_Oldpark_1901/` | 12–19 | 5,155 | 28.8 | 54.6302 | 54.6119 | -5.9462 | -6.0067 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
 | `Godfrey_Ballymena_1903/` | 12–19 | 2,864 | 25.1 | 54.8750 | 54.8606 | -6.2482 | -6.2863 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Belfast_1959-60/` | 12–18 | 389 | 8.1 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies |
+| `Belfast_1959-60/` | 12–19 | 1,339 | 28.0 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies. Sharpened (see notes) |
 | `Ballymena_1964-65/` | 12–17 | 194 | 3.0 | 54.8715 | 54.8567 | -6.2460 | -6.2802 | Ordnance Survey plan 67-8, own copy |
 | `Belfast_1950s/` | 12–17 | 211 | 4.9 | 54.6249 | 54.5987 | -5.9200 | -5.9541 | Housing Executive plans (Lower Shankill, Lower Oldpark, Tiger's Bay) |
 | `Peters_Hill_1969/` | 12–17 | 54 | 0.9 | 54.6046 | 54.5989 | -5.9266 | -5.9417 | Extracts printed in a Queen's University Belfast paper |
@@ -163,7 +163,7 @@ made from.
 | `Goad_key_1898/` | 12–17 | 247 | 4.3 | 54.6251 | 54.5992 | -5.8948 | -5.9375 | Goad key plan of the harbour sheets, British Library scan on Wikimedia Commons |
 | `Goad_key_1887/` | 12–18 | 407 | 5.0 | 54.6066 | 54.5907 | -5.9128 | -5.9376 | Goad key plan of the city sheets, British Library scan on Wikimedia Commons |
 
-Total: 21,570 tiles, 287 MB.
+Total: 25,266 tiles, 344 MB.
 
 URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y}.png`
 
@@ -180,6 +180,16 @@ Notes on these sets:
 - **One depth per set.** Every sheet in a folder is cut to the same deepest
   zoom. Goad 1898 sheets 53 to 57 were scanned at half the detail of the other
   1898 sheets, so they have their own folder.
+- **`Belfast_1959-60` is sharpened.** The two plans are photographs of paper
+  sheets at about 2.5 pixels per metre, grey on grey. Before cutting, the
+  picture is doubled in size, its greys are stretched and its edges sharpened
+  (`--enhance`), and the set goes one zoom deeper than the photo needs, so
+  Earth does not enlarge soft tiles itself. This makes the lines and the
+  larger house numbers easier to read. It adds no detail: the small house
+  numbers are only as clear as the photo.
+- **Missing tiles.** The sets are sparse, so most requests outside a sheet
+  get a 404. `404.html` in the repo root keeps that reply to a few bytes in
+  place of GitHub's 9 KB page.
 - **How they are cut.** `kdb_map_tiles.py` in the private Kerr_Genealogy repo
   (`7_Automation/repo_tools/kerr_database/`) places each sheet with the atlas's
   own position numbers, then halves the picture for each shallower zoom.
@@ -199,3 +209,16 @@ Notes on these sets:
   once.
 - The first time a project loads tiles from this site, Earth asks to allow
   content from `bazilisx.github.io`.
+- Earth keeps a layer's **Tile coverage box to one decimal of a degree**. A box
+  typed as 54.6019 is stored as 54.6. After the project is reloaded, Earth
+  cuts the layer off at the stored box, and a box that rounds to nothing draws
+  nothing. So type each edge rounded **outward** to one decimal: for the
+  Belfast sets, North 54.7, South 54.5, West -6.0 or -6.1, East -5.8 or -5.9.
+  The `Belfast/` base set runs south to 54.5609, so a South edge typed as
+  54.5609 is stored as 54.6 and cuts the map off there. Use 54.5.
+- What you see right after adding or editing an overlay is not what a fresh
+  load shows (the box is not applied yet). Judge a layer only after reloading
+  the page.
+- With every old picture overlay removed and 21 tile overlays switched on, a
+  fresh load sharpens fully. The earlier blur came from picture overlays lying
+  over the tiles, and from nothing in the tiles.

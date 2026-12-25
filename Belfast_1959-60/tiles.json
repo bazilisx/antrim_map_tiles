@@ -4,8 +4,8 @@
  "ext": "png",
  "tile": 256,
  "zmin": 12,
- "zmax": 18,
- "tiles": 389,
+ "zmax": 19,
+ "tiles": 1339,
  "by_zoom": {
   "12": 1,
   "13": 2,
@@ -13,9 +13,11 @@
   "15": 9,
   "16": 29,
   "17": 84,
-  "18": 261
+  "18": 261,
+  "19": 950
  },
- "bytes": 8123985,
+ "enhanced": true,
+ "bytes": 28006529,
  "north": 54.60775,
  "south": 54.59999,
  "east": -5.92162,
@@ -35,5 +37,5 @@
    "px_per_m": 2.51
   }
  ],
- "metres_per_pixel_at_zmax": 0.3459
+ "metres_per_pixel_at_zmax": 0.173
 }
