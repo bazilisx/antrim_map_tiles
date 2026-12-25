@@ -215,6 +215,20 @@ Notes on these sets:
   zoom. `merge` lays finished sets over one another, the last on top, and
   copies a tile's bytes unchanged where one map fills it.
 
+### Redrawn vector map (pilot, 25 December 2026)
+
+`Vector_map_pilot/` (zooms 15–21, 667 tiles, 8 MB) is a redrawing, not a
+scan. Building outlines, street edges, street names, house numbers and
+business names are traced from the scans and drawn in one style, so the map
+looks the same everywhere and stays crisp at every zoom. The pilot covers two
+blocks: Gordon Street from Goad sheet 11 of 1887, and Letitia Street from the
+Ordnance Survey plan of 1959 to 1960 (rough, because that photo is soft; its
+house numbers are doubtful readings and are drawn in grey). The data behind
+it and the tool (`kdb_vector_map.py`) are in the Kerr_Genealogy repository.
+
+URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
+box north 54.7, south 54.6, east -5.9, west -6.0.
+
 ### What was learned about tile overlays in Google Earth Web (25 December 2026)
 
 - Earth draws every tile overlay **under** every image overlay (a picture added
