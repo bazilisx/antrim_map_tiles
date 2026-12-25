@@ -1,0 +1,32 @@
+{
+ "set": "Ballymena_1964-65",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 17,
+ "tiles": 194,
+ "by_zoom": {
+  "12": 1,
+  "13": 1,
+  "14": 4,
+  "15": 16,
+  "16": 42,
+  "17": 130
+ },
+ "bytes": 3022441,
+ "north": 54.8715,
+ "south": 54.85666,
+ "east": -6.246,
+ "west": -6.2802,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Ballymena, 1964–5",
+   "year": 1964,
+   "source": "Extracts/Ballymena 67-8 1964-5.jpg",
+   "px_per_m": 1.42
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.6919
+}

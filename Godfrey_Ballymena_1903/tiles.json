@@ -1,0 +1,34 @@
+{
+ "set": "Godfrey_Ballymena_1903",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 19,
+ "tiles": 2864,
+ "by_zoom": {
+  "12": 1,
+  "13": 2,
+  "14": 6,
+  "15": 15,
+  "16": 48,
+  "17": 150,
+  "18": 551,
+  "19": 2091
+ },
+ "bytes": 25053099,
+ "north": 54.87498,
+ "south": 54.86057,
+ "east": -6.24822,
+ "west": -6.28627,
+ "gray": true,
+ "sheets": [
+  {
+   "name": "Godfrey Ballymena, 1903",
+   "year": 1903,
+   "source": "Godfrey/G4new/",
+   "px_per_m": 5.5
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.173
+}

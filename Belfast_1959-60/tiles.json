@@ -1,0 +1,39 @@
+{
+ "set": "Belfast_1959-60",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 18,
+ "tiles": 389,
+ "by_zoom": {
+  "12": 1,
+  "13": 2,
+  "14": 3,
+  "15": 9,
+  "16": 29,
+  "17": 84,
+  "18": 261
+ },
+ "bytes": 8123985,
+ "north": 54.60775,
+ "south": 54.59999,
+ "east": -5.92162,
+ "west": -5.95794,
+ "gray": false,
+ "sheets": [
+  {
+   "name": "Letitia Street, Peter’s Hill, York Street, 1959–60",
+   "year": 1959,
+   "source": "Extracts/Belfast 130-13NE 1959-60.jpg",
+   "px_per_m": 2.51
+  },
+  {
+   "name": "Shankill, 1959–60",
+   "year": 1959,
+   "source": "Extracts/Belfast 130-13NW 1959-60.jpg",
+   "px_per_m": 2.51
+  }
+ ],
+ "metres_per_pixel_at_zmax": 0.3459
+}
