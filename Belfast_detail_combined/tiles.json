@@ -1,0 +1,304 @@
+{
+ "set": "Belfast_detail_combined",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 20,
+ "tiles": 16829,
+ "by_zoom": {
+  "12": 4,
+  "13": 7,
+  "14": 18,
+  "15": 60,
+  "16": 204,
+  "17": 712,
+  "18": 2653,
+  "19": 10076,
+  "20": 3095
+ },
+ "bytes": 218583457,
+ "north": 54.6302,
+ "south": 54.5853,
+ "east": -5.8939,
+ "west": -6.00666,
+ "merged_from": [
+  "Belfast_1959-60_Shankill",
+  "Godfrey_Oldpark_1901",
+  "Godfrey_Shankill_1901",
+  "Godfrey_East_Belfast_1902",
+  "Godfrey_Central_Belfast_1931",
+  "Belfast_1959-60_Letitia_York_Street",
+  "Goad_1898_sheets_53-57",
+  "Goad_1930_Millfield",
+  "Goad_1898",
+  "Goad_1887"
+ ],
+ "order": "the last set in merged_from is on top",
+ "sheets": [
+  {
+   "name": "Shankill, 1959–60",
+   "year": 1959,
+   "source": "Extracts/Belfast 130-13NW 1959-60.jpg",
+   "px_per_m": 2.51
+  },
+  {
+   "name": "Godfrey Oldpark, 1901",
+   "year": 1901,
+   "source": "Godfrey/G3new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey Ligoniel inset, 1901",
+   "year": 1901,
+   "source": "Godfrey/G5/",
+   "px_per_m": 2.4
+  },
+  {
+   "name": "Godfrey Shankill, 1901",
+   "year": 1901,
+   "source": "Godfrey/G2new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey East Belfast, 1902",
+   "year": 1902,
+   "source": "Godfrey/G1new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey Central Belfast, 1931",
+   "year": 1931,
+   "source": "Godfrey/G0new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Letitia Street, Peter’s Hill, York Street, 1959–60",
+   "year": 1959,
+   "source": "Extracts/Belfast 130-13NE 1959-60.jpg",
+   "px_per_m": 2.51
+  },
+  {
+   "name": "Goad sheet 53, 1898",
+   "year": 1898,
+   "source": "Goad/53.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad sheet 54, 1898",
+   "year": 1898,
+   "source": "Goad/54.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad sheet 55-1, 1898",
+   "year": 1898,
+   "source": "Goad/55-1.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad sheet 55-2, 1898",
+   "year": 1898,
+   "source": "Goad/55-2.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad sheet 56, 1898",
+   "year": 1898,
+   "source": "Goad/56.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad sheet 57, 1898",
+   "year": 1898,
+   "source": "Goad/57.jpg",
+   "px_per_m": 6.4
+  },
+  {
+   "name": "Goad Millfield 22, 1930",
+   "year": 1930,
+   "source": "Goad/M22.jpg",
+   "px_per_m": 3.16
+  },
+  {
+   "name": "Goad Millfield 23, 1930",
+   "year": 1930,
+   "source": "Goad/M23.jpg",
+   "px_per_m": 3.27
+  },
+  {
+   "name": "Goad Millfield 24, 1930",
+   "year": 1930,
+   "source": "Goad/M24.jpg",
+   "px_per_m": 3.25
+  },
+  {
+   "name": "Goad Millfield 25, 1930",
+   "year": 1930,
+   "source": "Goad/M25.jpg",
+   "px_per_m": 3.37
+  },
+  {
+   "name": "Goad sheet 42, 1898",
+   "year": 1898,
+   "source": "Goad/42.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 43, 1898",
+   "year": 1898,
+   "source": "Goad/43.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 44, 1898",
+   "year": 1898,
+   "source": "Goad/44.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 45, 1898",
+   "year": 1898,
+   "source": "Goad/45.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 46, 1898",
+   "year": 1898,
+   "source": "Goad/46.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 47, 1898",
+   "year": 1898,
+   "source": "Goad/47.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 48, 1898",
+   "year": 1898,
+   "source": "Goad/48.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 49, 1898",
+   "year": 1898,
+   "source": "Goad/49.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 50, 1898",
+   "year": 1898,
+   "source": "Goad/50.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 51, 1898",
+   "year": 1898,
+   "source": "Goad/51.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 52, 1898",
+   "year": 1898,
+   "source": "Goad/52.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 2-1, 1887",
+   "year": 1887,
+   "source": "Goad/2-1.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 2-2, 1887",
+   "year": 1887,
+   "source": "Goad/2-2.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 3, 1887",
+   "year": 1887,
+   "source": "Goad/3.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 4, 1887",
+   "year": 1887,
+   "source": "Goad/4.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 5, 1887",
+   "year": 1887,
+   "source": "Goad/5.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 6, 1887",
+   "year": 1887,
+   "source": "Goad/6.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 7, 1887",
+   "year": 1887,
+   "source": "Goad/7.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 8-1, 1887",
+   "year": 1887,
+   "source": "Goad/8-1.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 8-2, 1887",
+   "year": 1887,
+   "source": "Goad/8-2.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 9, 1887",
+   "year": 1887,
+   "source": "Goad/9.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 10-1, 1887",
+   "year": 1887,
+   "source": "Goad/10-1.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 10-2, 1887",
+   "year": 1887,
+   "source": "Goad/10-2.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 11, 1887",
+   "year": 1887,
+   "source": "Goad/11.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 12, 1887",
+   "year": 1887,
+   "source": "Goad/12.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 13, 1887",
+   "year": 1887,
+   "source": "Goad/13.jpg",
+   "px_per_m": 12.7
+  },
+  {
+   "name": "Goad sheet 14, 1887",
+   "year": 1887,
+   "source": "Goad/14.jpg",
+   "px_per_m": 12.7
+  }
+ ]
+}

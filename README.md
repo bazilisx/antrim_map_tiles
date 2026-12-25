@@ -135,37 +135,46 @@ URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y
 
 ### House-level maps (cut from the Kerr Historical Atlas, `.png`)
 
-Added 25 December 2026. These are the maps of the Kerr Historical Atlas
-(`3_Places/Maps/Historical_Atlas/` in the Genealogy_Data Dropbox folder), cut
-into the same kind of tile pyramid as the two sets above. Each folder holds a
-`tiles.json` with its bounds, zoom range, tile counts and the sheets it was
-made from.
+Google Earth asks this site for every tile of every layer in view. When 21
+layers were switched on at once, GitHub Pages answered "Rate limit exceeded"
+for some minutes and the maps went blank or stayed blurry (seen 25 December
+2026). So the Earth project uses **a few merged sets**: in each one the maps
+already lie over one another, the sharpest scan on top.
 
-| Folder | Zooms | Tiles | MB | North | South | East | West | Source |
-|--------|-------|-------|----|-------|-------|------|------|--------|
-| `Goad_1887/` | 12–20 | 2,264 | 45.5 | 54.6053 | 54.5929 | -5.9205 | -5.9348 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
-| `Goad_1898/` | 12–20 | 2,160 | 38.5 | 54.6175 | 54.6020 | -5.9070 | -5.9294 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
-| `Goad_1898_sheets_53-57/` | 12–19 | 976 | 16.6 | 54.6185 | 54.6057 | -5.8974 | -5.9217 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
-| `Goad_1930_Millfield/` | 12–19 | 174 | 4.2 | 54.6055 | 54.5993 | -5.9302 | -5.9369 | Goad fire insurance plans, British Library scans on Wikimedia Commons |
-| `Godfrey_Central_Belfast_1931/` | 12–19 | 2,310 | 46.8 | 54.6014 | 54.5870 | -5.9119 | -5.9465 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Godfrey_East_Belfast_1902/` | 12–19 | 1,929 | 29.5 | 54.5996 | 54.5853 | -5.8939 | -5.9217 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Godfrey_Shankill_1901/` | 12–19 | 2,835 | 34.4 | 54.6158 | 54.6014 | -5.9463 | -5.9841 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Godfrey_Oldpark_1901/` | 12–19 | 5,155 | 28.8 | 54.6302 | 54.6119 | -5.9462 | -6.0067 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Godfrey_Ballymena_1903/` | 12–19 | 2,864 | 25.1 | 54.8750 | 54.8606 | -6.2482 | -6.2863 | Alan Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans, own scans |
-| `Belfast_1959-60/` | 12–19 | 1,339 | 28.0 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies. Sharpened (see notes) |
+| Folder | Zooms | Tiles | MB | North | South | East | West | Holds, bottom to top |
+|--------|-------|-------|----|-------|-------|------|------|----------------------|
+| `Belfast_detail_combined/` | 12–20 | 16,829 | 218.6 | 54.6302 | 54.5853 | -5.8939 | -6.0067 | Every house-level Belfast map: 1959–60 Shankill sheet, Godfrey Oldpark 1901, Shankill 1901, East Belfast 1902, Central Belfast 1931, 1959–60 Letitia Street and York Street sheet, Goad 1898 sheets 53–57, Goad 1930 Millfield, Goad 1898, Goad 1887 |
+| `Goad_plans_Belfast/` | 12–20 | 5,273 | 97.7 | 54.6185 | 54.5929 | -5.8974 | -5.9369 | Goad fire insurance plans: 1898 sheets 53–57, 1930 Millfield, 1898, 1887 |
+| `Godfrey_Belfast/` | 12–19 | 11,611 | 135.5 | 54.6302 | 54.5853 | -5.8939 | -6.0067 | Alan Godfrey Edition sheets: Oldpark 1901 (with the Ligoniel inset), Shankill 1901, East Belfast 1902, Central Belfast 1931 |
+| `Belfast_1959-60/` | 12–19 | 1,339 | 28.0 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies, sharpened (see notes). The only maps here that print house numbers on Letitia Street |
+| `Belfast_index_maps/` | 12–18 | 1,821 | 23.6 | 54.6273 | 54.5784 | -5.8834 | -5.9576 | Street growth 1600 to 1900 (RIA), Goad key 1898, Goad key 1887, Belfast about 1830 (RIA) |
+| `Belfast_extracts_1901-1969/` | 12–17 | 235 | 5.3 | 54.6249 | 54.5987 | -5.9200 | -5.9541 | Low-detail extracts: Peter's Hill 1901, Housing Executive plans of the 1950s, Peter's Hill 1969 |
+| `Godfrey_Ballymena_1903/` | 12–19 | 2,864 | 25.1 | 54.8750 | 54.8606 | -6.2482 | -6.2863 | Alan Godfrey Edition, Ballymena 1903 |
 | `Ballymena_1964-65/` | 12–17 | 194 | 3.0 | 54.8715 | 54.8567 | -6.2460 | -6.2802 | Ordnance Survey plan 67-8, own copy |
-| `Belfast_1950s/` | 12–17 | 211 | 4.9 | 54.6249 | 54.5987 | -5.9200 | -5.9541 | Housing Executive plans (Lower Shankill, Lower Oldpark, Tiger's Bay) |
-| `Peters_Hill_1969/` | 12–17 | 54 | 0.9 | 54.6046 | 54.5989 | -5.9266 | -5.9417 | Extracts printed in a Queen's University Belfast paper |
-| `Peters_Hill_1901/` | 12–16 | 21 | 0.5 | 54.6058 | 54.5988 | -5.9262 | -5.9433 | Extracts printed in a Queen's University Belfast paper |
 | `Ballymena_1842/` | 12–16 | 34 | 0.6 | 54.8736 | 54.8601 | -6.2669 | -6.2881 | Ballymena plan of 1842, from an ArcGIS story map |
-| `Belfast_street_growth_1600-1900/` | 12–17 | 1,175 | 19.6 | 54.6273 | 54.5784 | -5.8834 | -5.9576 | Street growth map, Royal Irish Academy, Irish Historic Towns Atlas |
-| `Belfast_1830/` | 12–18 | 917 | 8.5 | 54.6103 | 54.5902 | -5.9103 | -5.9409 | Belfast about 1830, Royal Irish Academy, Irish Historic Towns Atlas |
-| `Goad_key_1898/` | 12–17 | 247 | 4.3 | 54.6251 | 54.5992 | -5.8948 | -5.9375 | Goad key plan of the harbour sheets, British Library scan on Wikimedia Commons |
-| `Goad_key_1887/` | 12–18 | 407 | 5.0 | 54.6066 | 54.5907 | -5.9128 | -5.9376 | Goad key plan of the city sheets, British Library scan on Wikimedia Commons |
-
-Total: 25,266 tiles, 344 MB.
 
 URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y}.png`
+
+Sources: Goad plans are British Library scans on Wikimedia Commons, except
+the four 1930 Millfield sheets, which are small preview pictures that carry
+an `oldstreetmaps.co.uk` watermark. Godfrey sheets are own scans of the Alan
+Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans.
+
+**In the Earth project**, folder "Historic Maps":
+
+1. "1 Maps to keep on": `Belfast/` (town base), `Belfast_detail_combined/`,
+   `Ballymena/` (town base), `Godfrey_Ballymena_1903/`. Two layers answer any
+   view of Belfast, two any view of Ballymena.
+2. "2 Single maps, one at a time": the other sets, switched off. Switch one
+   on to see that map alone over the combined layer.
+
+Sets replaced by the merged ones and removed from the site on 25 December
+2026 (they are in the git history, and `kdb_map_tiles.py build` cuts them
+again): `Goad_1887`, `Goad_1898`, `Goad_1898_sheets_53-57`,
+`Goad_1930_Millfield`, `Godfrey_Central_Belfast_1931`,
+`Godfrey_East_Belfast_1902`, `Godfrey_Shankill_1901`, `Godfrey_Oldpark_1901`,
+`Belfast_1950s`, `Peters_Hill_1969`, `Peters_Hill_1901`, `Belfast_1830`,
+`Belfast_street_growth_1600-1900`, `Goad_key_1898`, `Goad_key_1887`.
 
 Notes on these sets:
 
@@ -173,13 +182,10 @@ Notes on these sets:
   JPEG data under that name, because JPEG is much smaller. A tile on the edge
   of a sheet is a real PNG with a clear background, so the map underneath shows
   past the edge. Google Earth Web and browsers read both by content.
-- **Deepest zoom.** Each set goes down to the first zoom that holds the full
-  detail of its scan: zoom 20 for the Goad plans (about 11 pixels per metre),
-  zoom 19 for the Godfrey sheets (about 5.5), zoom 16 to 18 for the rest.
-  A deeper zoom would add tiles and no detail.
-- **One depth per set.** Every sheet in a folder is cut to the same deepest
-  zoom. Goad 1898 sheets 53 to 57 were scanned at half the detail of the other
-  1898 sheets, so they have their own folder.
+- **Deepest zoom.** A tile exists at a zoom where at least one map in the set
+  has detail for it: zoom 20 for the Goad plans (about 11 pixels per metre),
+  zoom 19 for the Godfrey sheets (about 5.5) and the 1959–60 plans. Under a
+  Goad tile, a Godfrey sheet that stops at zoom 19 shows enlarged.
 - **`Belfast_1959-60` is sharpened.** The two plans are photographs of paper
   sheets at about 2.5 pixels per metre, grey on grey. Before cutting, the
   picture is doubled in size, its greys are stretched and its edges sharpened
@@ -187,13 +193,14 @@ Notes on these sets:
   Earth does not enlarge soft tiles itself. This makes the lines and the
   larger house numbers easier to read. It adds no detail: the small house
   numbers are only as clear as the photo.
-- **Missing tiles.** The sets are sparse, so most requests outside a sheet
-  get a 404. `404.html` in the repo root keeps that reply to a few bytes in
-  place of GitHub's 9 KB page.
-- **How they are cut.** `kdb_map_tiles.py` in the private Kerr_Genealogy repo
-  (`7_Automation/repo_tools/kerr_database/`) places each sheet with the atlas's
-  own position numbers, then halves the picture for each shallower zoom.
-  Command: `python3 kdb_map_tiles.py build --atlas <atlas folder> --out <this repo>`.
+- **Missing tiles.** The sets are sparse, so requests outside a sheet get a
+  404. `404.html` in the repo root keeps that reply to a few bytes in place
+  of GitHub's 9 KB page.
+- **How they are made.** `kdb_map_tiles.py` in the private Kerr_Genealogy repo
+  (`7_Automation/repo_tools/kerr_database/`). `build` places each sheet with
+  the atlas's own position numbers and halves the picture for each shallower
+  zoom. `merge` lays finished sets over one another, the last on top, and
+  copies a tile's bytes unchanged where one map fills it.
 
 ### What was learned about tile overlays in Google Earth Web (25 December 2026)
 
@@ -219,6 +226,11 @@ Notes on these sets:
 - What you see right after adding or editing an overlay is not what a fresh
   load shows (the box is not applied yet). Judge a layer only after reloading
   the page.
-- With every old picture overlay removed and 21 tile overlays switched on, a
-  fresh load sharpens fully. The earlier blur came from picture overlays lying
-  over the tiles, and from nothing in the tiles.
+- Two things made the maps blurry or blank on 25 December 2026: old picture
+  overlays lying over the tiles, and the rate limit below.
+- **Rate limit.** GitHub Pages answers "Rate limit exceeded. Please wait a
+  few minutes before retrying your request." when one address asks for too
+  much at once. Two all-layers-on loads of 21 tile overlays within two
+  minutes were enough. While it lasts, every tile layer from this site is
+  blank, or stays at whatever zoom it had reached. Keep the number of layers
+  that are switched on small.
