@@ -1,0 +1,60 @@
+{
+ "set": "Belfast_extracts_1901-1969",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 17,
+ "tiles": 235,
+ "by_zoom": {
+  "12": 2,
+  "13": 4,
+  "14": 6,
+  "15": 18,
+  "16": 49,
+  "17": 156
+ },
+ "bytes": 5315800,
+ "north": 54.62485,
+ "south": 54.59872,
+ "east": -5.91996,
+ "west": -5.95412,
+ "merged_from": [
+  "Peters_Hill_1901",
+  "Belfast_1950s",
+  "Peters_Hill_1969"
+ ],
+ "order": "the last set in merged_from is on top",
+ "sheets": [
+  {
+   "name": "Peter’s Hill and Smithfield, 1901",
+   "year": 1901,
+   "source": "Extracts/Peters Hill 1901.png",
+   "px_per_m": 0.79
+  },
+  {
+   "name": "Shankill, Peter’s Hill, Old Lodge Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NS.png",
+   "px_per_m": 0.98
+  },
+  {
+   "name": "Lower Oldpark, Crumlin Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NO.png",
+   "px_per_m": 0.71
+  },
+  {
+   "name": "Tiger’s Bay, Duncairn, York Road, 1950s",
+   "year": 1959,
+   "source": "Extracts/NT.png",
+   "px_per_m": 0.43
+  },
+  {
+   "name": "Peter’s Hill and Letitia Street, 1969",
+   "year": 1969,
+   "source": "Extracts/Peters Hill 1969.png",
+   "px_per_m": 0.97
+  }
+ ]
+}
