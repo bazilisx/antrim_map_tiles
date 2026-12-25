@@ -1,0 +1,63 @@
+{
+ "set": "Godfrey_Belfast",
+ "format": "jpgpng",
+ "ext": "png",
+ "tile": 256,
+ "zmin": 12,
+ "zmax": 19,
+ "tiles": 11611,
+ "by_zoom": {
+  "12": 4,
+  "13": 7,
+  "14": 16,
+  "15": 49,
+  "16": 168,
+  "17": 590,
+  "18": 2228,
+  "19": 8549
+ },
+ "bytes": 135471643,
+ "north": 54.6302,
+ "south": 54.5853,
+ "east": -5.8939,
+ "west": -6.00666,
+ "merged_from": [
+  "Godfrey_Oldpark_1901",
+  "Godfrey_Shankill_1901",
+  "Godfrey_East_Belfast_1902",
+  "Godfrey_Central_Belfast_1931"
+ ],
+ "order": "the last set in merged_from is on top",
+ "sheets": [
+  {
+   "name": "Godfrey Oldpark, 1901",
+   "year": 1901,
+   "source": "Godfrey/G3new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey Ligoniel inset, 1901",
+   "year": 1901,
+   "source": "Godfrey/G5/",
+   "px_per_m": 2.4
+  },
+  {
+   "name": "Godfrey Shankill, 1901",
+   "year": 1901,
+   "source": "Godfrey/G2new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey East Belfast, 1902",
+   "year": 1902,
+   "source": "Godfrey/G1new/",
+   "px_per_m": 5.5
+  },
+  {
+   "name": "Godfrey Central Belfast, 1931",
+   "year": 1931,
+   "source": "Godfrey/G0new/",
+   "px_per_m": 5.5
+  }
+ ]
+}
