@@ -232,6 +232,18 @@ Park Street, Upper Library Street, Kent Street and North Street, from the
 sharp close photo of the 1959 to 1960 plan. Its 211 house numbers and names
 were read twice, by two readers who did not see each other's reading.
 
+Corrected 25 December 2026 (evening): the drawing was audited against the
+printed sheets, because it held lines and shapes that the print does not have
+(printed crosses through buildings, hydrant circles, lettering and block
+numbers traced as walls, stains on the faded 1898 sheets). The tracer was
+corrected, every sheet was looked through piece by piece beside its original,
+and what was still wrong was taken out. The set now holds 13,581 tiles (zooms
+15–21, 28.9 MB) from 22 Goad sheets of 1887 and 1898 (sheets 2 to 14, 42, 44
+to 47 and 49) and the two parts of the 1959 to 1960 plan. Eleven harbour, dock
+and railway sheets (43, 48, 50 to 57) are held back until their drawing is
+clean. Where a made-up line was taken out, a real line beside it can have a
+short gap, and some large faded mills have lost part of their outline.
+
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
