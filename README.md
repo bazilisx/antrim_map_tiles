@@ -232,7 +232,7 @@ Park Street, Upper Library Street, Kent Street and North Street, from the
 sharp close photo of the 1959 to 1960 plan. Its 211 house numbers and names
 were read twice, by two readers who did not see each other's reading.
 
-Corrected 25 December 2026 (evening): the drawing was audited against the
+Corrected 25 December 2026 (evening): the drawing was audited against the Later the same evening the real walls that the corrections had taken out with the faults were drawn again from the print (about 1,370 m, thin printed lines that are straight for 2.5 m and join the drawing), and tinted shapes left without an outline round lettering were removed.
 printed sheets, because it held lines and shapes that the print does not have
 (printed crosses through buildings, hydrant circles, lettering and block
 numbers traced as walls, stains on the faded 1898 sheets). The tracer was
