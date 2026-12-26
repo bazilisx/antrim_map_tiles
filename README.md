@@ -173,19 +173,10 @@ the four 1930 Millfield sheets, which are small preview pictures that carry
 an `oldstreetmaps.co.uk` watermark. Godfrey sheets are own scans of the Alan
 Godfrey Edition reprints of the Ordnance Survey 1:1,056 town plans.
 
-**In the Earth project**, folder "Historic Maps" holds four folders. Earth
-draws a layer lower in the list on top, so the order is coarse to fine:
-
-1. "1 Town base maps, 1888-1915 (keep on)": `Belfast/` and `Ballymena/`.
-2. "2 Small-scale maps, 1830 to 1969 (off)": `Belfast_index_maps/`,
-   `Belfast_extracts_1901-1969/`, `Ballymena_1842/`, `Ballymena_1964-65/`.
-   They cover the town base, so they are switched off. Being above folder 3
-   in the list, they never cover a detailed map.
-3. "3 Detailed maps, combined (keep on)": `Belfast_detail_combined/` and
-   `Godfrey_Ballymena_1903/`. With folder 1, two layers answer any view of
-   Belfast and two any view of Ballymena.
-4. "4 Single map types (off, already in folder 3)": `Godfrey_Belfast/`,
-   `Belfast_1959-60/`, `Goad_plans_Belfast/`, to look at one map type alone.
+**In the Earth project** (since 26 December 2026) there are three top folders:
+family pins from the spreadsheet, the current redrawn line map (`Line_map_v2/`),
+and the old version with every map scan as its own layer. Every scan is switched
+off; switch on one at a time. Earth draws a layer lower in the list on top.
 
 Fresh loads timed on 25 December 2026, 3D buildings off, camera about 280 m:
 the maps were sharp 14 to 16 seconds after the link was opened, with the
@@ -289,24 +280,30 @@ box north 54.7, south 54.6, east -5.9, west -6.0.
 
 ### Line map, second version (26 December 2026)
 
-`Line_map_v2/` (zooms 15–21, 27,457 tiles, 127 MB) is the redrawn map made a
-new way for the two sheets of the Ordnance Survey plan of 1959 to 1960. The
-picture is cleaned to black and white, lettering, numbers and specks are
-taken out, and what is left is turned into straight lines of one width:
-blocks and their divisions, buildings in one light tint, kerbs as dashed
-lines. The Shankill sheet is drawn for the first time (9,532 buildings), and
-the Letitia Street, Peter's Hill and York Street sheet is drawn again the
-same way (4,474 buildings). The 22 Goad sheets and all house numbers are the
-same as in `Vector_map_pilot/`, which stays as it was for comparison. The
-Shankill sheet has 141 street names and 39 building names from two readings;
-its house numbers are not read yet. Known faults, from a sample check of 12
-places on the Shankill sheet: about 9 faults per 100 m square, mostly a solid
-kerb at a gateway or corner drawn as a wall, a kerb with a piece missing, or
-a faint wall missing. The tool is `kdb_clean_sheet.py` in the Kerr_Genealogy
-repository.
+`Line_map_v2/` (zooms 15–21, 114,786 tiles, 237 MB) is the redrawn map: walls as
+straight lines of one width, buildings in one light tint, kerbs dashed, no
+lettering or hatching from the print. It holds 38 sheets. Where two cover the same
+ground, the first in this list is drawn:
+
+1. Goad fire insurance plans of 1887 and 1898, 25 sheets, with house numbers. Eight
+   sheets of docks and timber yards are held back.
+2. Ordnance Survey plan of 1959 to 1960, two sheets.
+3. Alan Godfrey Edition sheets: Central Belfast 1931, East Belfast 1902, Shankill
+   1901, Oldpark 1901, Ballymena 1903.
+4. Sheets that fill gaps: five Ordnance Survey 25-inch sheets, 4th edition (year not
+   stated in source), from Queen's University Belfast's map service, and the blocks
+   round Spamount Street and Duncairn Gardens from the Ordnance Survey of Northern
+   Ireland 1:1,250 plan of 1979 to 1995 (Crown copyright).
+
+Zoom 21 exists for groups 1 and 2 and the 1979 to 1995 blocks. The Queen's sheets are
+drawn from a coarse scan: street fronts and party walls follow the print, small
+divisions behind the houses are approximate. Known faults elsewhere: saw-tooth edges
+on hatched buildings with no printed outline, and broken roofs at the railway
+station. The tools are `kdb_goad.py`, `kdb_clean_sheet.py`, `kdb_godfrey.py`,
+`kdb_coarse_plan.py` and `kdb_vector_map.py` in the Kerr_Genealogy repository.
 
 URL: `https://bazilisx.github.io/antrim_map_tiles/Line_map_v2/${z}/${x}/${y}.png`,
-box north 54.7, south 54.5, east -5.9, west -6.0.
+box north 54.9, south 54.5, east -5.8, west -6.3.
 
 ### Sharp close photos of the 1959 to 1960 plan (25 December 2026)
 
