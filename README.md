@@ -149,11 +149,24 @@ already lie over one another, the sharpest scan on top.
 | `Belfast_1959-60/` | 12–19 | 1,339 | 28.0 | 54.6078 | 54.6000 | -5.9216 | -5.9579 | Ordnance Survey plans 130-13NE and 130-13NW, own copies, sharpened (see notes). The only maps here that print house numbers on Letitia Street |
 | `Belfast_index_maps/` | 12–18 | 1,821 | 23.6 | 54.6273 | 54.5784 | -5.8834 | -5.9576 | Street growth 1600 to 1900 (RIA), Goad key 1898, Goad key 1887, Belfast about 1830 (RIA) |
 | `Belfast_extracts_1901-1969/` | 12–17 | 235 | 5.3 | 54.6249 | 54.5987 | -5.9200 | -5.9541 | Low-detail extracts: Peter's Hill 1901, Housing Executive plans of the 1950s, Peter's Hill 1969 |
+| `Belfast_1830/` | 12–18 | 917 | 8.5 | 54.6103 | 54.5902 | -5.9103 | -5.9409 | Belfast about 1830, one map (redrawn by the Royal Irish Academy for its town atlas) |
+| `Belfast_street_growth_1600-1900/` | 12–17 | 1,175 | 19.6 | 54.6273 | 54.5784 | -5.8834 | -5.9576 | Street growth 1600 to 1900, one map (Royal Irish Academy, drawn over a present-day street map) |
+| `Goad_key_1887/` | 12–18 | 407 | 5.0 | 54.6066 | 54.5907 | -5.9128 | -5.9376 | Key sheet of the Goad city plans, 1887 |
+| `Goad_key_1898/` | 12–17 | 247 | 4.3 | 54.6251 | 54.5992 | -5.8948 | -5.9375 | Key sheet of the Goad harbour plans, 1898 |
+| `Peters_Hill_1901/` | 12–16 | 21 | 0.5 | 54.6058 | 54.5988 | -5.9262 | -5.9433 | Extract, Peter's Hill and Smithfield, 1901 |
+| `Belfast_1950s/` | 12–17 | 211 | 4.9 | 54.6248 | 54.5987 | -5.9200 | -5.9541 | Three extracts of Housing Executive plans, 1950s |
+| `Peters_Hill_1969/` | 12–17 | 54 | 0.9 | 54.6046 | 54.5989 | -5.9266 | -5.9417 | Extract, Peter's Hill and Letitia Street, 1969 |
 | `Godfrey_Ballymena_1903/` | 12–19 | 2,864 | 25.1 | 54.8750 | 54.8606 | -6.2482 | -6.2863 | Alan Godfrey Edition, Ballymena 1903 |
 | `Ballymena_1964-65/` | 12–17 | 194 | 3.0 | 54.8715 | 54.8567 | -6.2460 | -6.2802 | Ordnance Survey plan 67-8, own copy |
 | `Ballymena_1842/` | 12–16 | 34 | 0.6 | 54.8736 | 54.8601 | -6.2669 | -6.2881 | Ballymena plan of 1842, from an ArcGIS story map |
 
 URL pattern: `https://bazilisx.github.io/antrim_map_tiles/<Folder>/${z}/${x}/${y}.png`
+
+26 December 2026: `Belfast_index_maps/` and `Belfast_extracts_1901-1969/` each lay
+several different maps over one another, so in Earth one layer looked like two maps
+stitched together. Each of those maps now has its own set (the seven rows from
+`Belfast_1830/` to `Peters_Hill_1969/`), and Earth uses those. The two merged sets
+stay on the site but are no longer used.
 
 Sources: Goad plans are British Library scans on Wikimedia Commons, except
 the four 1930 Millfield sheets, which are small preview pictures that carry
