@@ -260,6 +260,17 @@ Later the same night the numbers of eleven more Goad sheets (2-1, 3, 4, 5, 8-1,
 9, 10-1, 13, 45, 46, 49) were added the same way: 2,050 more, so 4,445 printed
 house numbers from 19 sheets are now drawn.
 
+26 December 2026: the whole sheet of the 1959 to 1960 plan (Letitia Street,
+Peter's Hill, York Street) is drawn, with its kerbs as dashed lines, where
+before only two parts of it were. The plan prints a 100 m grid, lettering on
+buildings and a light shading on streets and courts; each was drawn as walls
+or buildings at first and was taken out. Where a Goad sheet covers the same
+ground the Goad drawing is shown, because the house numbers were read from it.
+64 street names and 29 building names of the plan were added from two
+readings. The set now holds 18,078 tiles. Known faults: 64 places where a
+printed wall, kerb or tint is missing, and a strip about 35 m wide on the west
+edge of the sheet where the photograph is washed out.
+
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
