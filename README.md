@@ -274,6 +274,27 @@ edge of the sheet where the photograph is washed out.
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
+### Line map, second version (26 December 2026)
+
+`Line_map_v2/` (zooms 15–21, 27,457 tiles, 127 MB) is the redrawn map made a
+new way for the two sheets of the Ordnance Survey plan of 1959 to 1960. The
+picture is cleaned to black and white, lettering, numbers and specks are
+taken out, and what is left is turned into straight lines of one width:
+blocks and their divisions, buildings in one light tint, kerbs as dashed
+lines. The Shankill sheet is drawn for the first time (9,532 buildings), and
+the Letitia Street, Peter's Hill and York Street sheet is drawn again the
+same way (4,474 buildings). The 22 Goad sheets and all house numbers are the
+same as in `Vector_map_pilot/`, which stays as it was for comparison. The
+Shankill sheet has 141 street names and 39 building names from two readings;
+its house numbers are not read yet. Known faults, from a sample check of 12
+places on the Shankill sheet: about 9 faults per 100 m square, mostly a solid
+kerb at a gateway or corner drawn as a wall, a kerb with a piece missing, or
+a faint wall missing. The tool is `kdb_clean_sheet.py` in the Kerr_Genealogy
+repository.
+
+URL: `https://bazilisx.github.io/antrim_map_tiles/Line_map_v2/${z}/${x}/${y}.png`,
+box north 54.7, south 54.5, east -5.9, west -6.0.
+
 ### Sharp close photos of the 1959 to 1960 plan (25 December 2026)
 
 `Belfast_1959-60_sharp_photos/` (zooms 15–20, 245 tiles, 4.5 MB) lies over
