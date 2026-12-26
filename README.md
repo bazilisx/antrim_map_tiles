@@ -232,7 +232,7 @@ Park Street, Upper Library Street, Kent Street and North Street, from the
 sharp close photo of the 1959 to 1960 plan. Its 211 house numbers and names
 were read twice, by two readers who did not see each other's reading.
 
-Corrected 25 December 2026 (evening): the drawing was audited against the Later the same evening the real walls that the corrections had taken out with the faults were drawn again from the print (about 1,370 m, thin printed lines that are straight for 2.5 m and join the drawing), and tinted shapes left without an outline round lettering were removed.
+Corrected 25 December 2026 (evening): the drawing was audited against the
 printed sheets, because it held lines and shapes that the print does not have
 (printed crosses through buildings, hydrant circles, lettering and block
 numbers traced as walls, stains on the faded 1898 sheets). The tracer was
@@ -243,6 +243,12 @@ to 47 and 49) and the two parts of the 1959 to 1960 plan. Eleven harbour, dock
 and railway sheets (43, 48, 50 to 57) are held back until their drawing is
 clean. Where a made-up line was taken out, a real line beside it can have a
 short gap, and some large faded mills have lost part of their outline.
+
+Later the same evening the real walls that the corrections had taken out with
+the faults were drawn again from the print (about 1,370 m: thin printed lines
+that are straight for 2.5 m and join the drawing), and tinted shapes left
+without an outline round lettering were removed. Some gaps remain where the
+printed line is too faint or too broken to find.
 
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
