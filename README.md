@@ -250,6 +250,12 @@ that are straight for 2.5 m and join the drawing), and tinted shapes left
 without an outline round lettering were removed. Some gaps remain where the
 printed line is too faint or too broken to find.
 
+House numbers, 25 December 2026 (late evening): 2,395 printed house numbers of
+eight Goad sheets (6, 7, 11, 12, 14, 42, 44, 47) are drawn at their place on
+the frontage. Each was read twice from the scan by readers who did not see
+each other's reading; where the two differed the print was looked at a third
+time. A number still in doubt is drawn in grey.
+
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
