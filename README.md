@@ -256,6 +256,10 @@ the frontage. Each was read twice from the scan by readers who did not see
 each other's reading; where the two differed the print was looked at a third
 time. A number still in doubt is drawn in grey.
 
+Later the same night the numbers of eleven more Goad sheets (2-1, 3, 4, 5, 8-1,
+9, 10-1, 13, 45, 46, 49) were added the same way: 2,050 more, so 4,445 printed
+house numbers from 19 sheets are now drawn.
+
 URL: `https://bazilisx.github.io/antrim_map_tiles/Vector_map_pilot/${z}/${x}/${y}.png`,
 box north 54.7, south 54.6, east -5.9, west -6.0.
 
