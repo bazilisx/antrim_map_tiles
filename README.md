@@ -280,26 +280,26 @@ box north 54.7, south 54.6, east -5.9, west -6.0.
 
 ### Line map, second version (26 December 2026)
 
-`Line_map_v2/` (zooms 15–21, 76,252 tiles, 160 MB) is the redrawn map: walls as
+`Line_map_v2/` (zooms 15–21, 30,935 tiles, 139 MB on disk) is the redrawn map: walls as
 straight lines of one width, buildings in one light tint, kerbs dashed, no
-lettering or hatching from the print. It holds 33 sheets. Where two cover the same
+lettering or hatching from the print. It holds 28 sheets. Where two cover the same
 ground, the first in this list is drawn:
 
 1. Goad fire insurance plans of 1887 and 1898, 25 sheets, with house numbers. Eight
    sheets of docks and timber yards are held back.
 2. Ordnance Survey plan of 1959 to 1960, two sheets.
-3. Alan Godfrey Edition sheets: Central Belfast 1931, East Belfast 1902, Shankill
-   1901, Oldpark 1901, Ballymena 1903.
-4. One sheet that fills a gap: the blocks round Spamount Street and Duncairn Gardens from the Ordnance Survey of Northern
+3. One sheet that fills a gap: the blocks round Spamount Street and Duncairn Gardens from the Ordnance Survey of Northern
    Ireland 1:1,250 plan of 1979 to 1995 (Crown copyright).
 
 Rule: a wall is drawn only where a print shows it. The five sheets drawn from the
 Queen's University Belfast scan were taken off on 26 December 2026, because that scan
 is too coarse to show the walls. Their ground is empty until a sharper map is found.
+The five Alan Godfrey Edition sheets (Central Belfast 1931, East Belfast 1902, Shankill
+1901, Oldpark 1901, Ballymena 1903) came off the same evening: the old tracing drew
+lettering as buildings and bent walls. They come back one by one as they are redrawn.
 
-Zoom 21 exists for groups 1 and 2 and the 1979 to 1995 blocks. Known faults elsewhere: saw-tooth edges
-on hatched buildings with no printed outline, and broken roofs at the railway
-station. The tools are `kdb_goad.py`, `kdb_clean_sheet.py`, `kdb_godfrey.py`,
+Zoom 21 exists for groups 1 and 2 and the 1979 to 1995 blocks. Known faults: small false
+shapes in the mill areas and at glass roofs on Goad sheets 44, 46, 48 and 49. The tools are `kdb_goad.py`, `kdb_clean_sheet.py`, `kdb_godfrey.py`,
 `kdb_coarse_plan.py` and `kdb_vector_map.py` in the Kerr_Genealogy repository.
 
 URL: `https://bazilisx.github.io/antrim_map_tiles/Line_map_v2/${z}/${x}/${y}.png`,
